@@ -17,11 +17,13 @@ namespace DesignPatternNight.Controllers
             Employee treasurer = new Treasurer();
             Employee managerAssistant = new ManagerAssistant();
             Employee manager = new Manager();
+            Employee areaDirectorAssistant = new AreaDirectorAssistant();
             Employee areaDirector = new AreaDirector();
 
             treasurer.SetNextApprover(managerAssistant);
             managerAssistant.SetNextApprover(manager);
-            manager.SetNextApprover(areaDirector);
+            manager.SetNextApprover(areaDirectorAssistant);
+            areaDirectorAssistant.SetNextApprover(areaDirector);
 
             treasurer.ProcessRequest(model);
 

@@ -25,7 +25,7 @@ namespace DesignPatternNight.ChainOfResponsibility
                 customerProcess.Amount = req.Amount;
                 customerProcess.CustomerName = req.CustomerName;
                 customerProcess.EmployeeName = "Sena Nur Özdemir";
-                customerProcess.Description = "Talep Reddedilmiştir, işlem bölge müdürüne yönlendirilmiştir.";
+                customerProcess.Description = "Talep Reddedilmiştir, işlem bölge müdür yardımcısına yönlendirilmiştir.";
                 context.CustomerProcesses.Add(customerProcess);
                 context.SaveChanges();
                 NextApprover.ProcessRequest(req);
